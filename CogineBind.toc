@@ -1,0 +1,10 @@
+## Interface: 120107, 50504, 20506, 11509, 16001
+## Title: CogineBind
+## Notes: Key bindings for the Cogine framework.
+## Author: Garrett HE <garrett.he@outlook.com>
+## X-License: MIT
+## Version: @project-version@
+## Dependencies: Cogine
+
+lib\bind.lua
+etc\commands.lua
