@@ -11,6 +11,7 @@ globals = {
 read_globals = {
     -- Cogine API
     "Cogine_RegisterCommand",
+    "Cogine_GetAllRegisteredCommands",
     "Cogine_ExecuteString",
     "Cogine_RaiseEvent",
     "Cogine_GetLastError",
